@@ -5,14 +5,25 @@
     <link>https://alwyndsouza.github.io</link>
     <description>Practical writing on Data Engineering, DataOps, dbt, Databricks, and AI Agents. Articles, open-source projects, and lessons from production data platforms.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:04:11 GMT</lastBuildDate>
     <atom:link href="https://alwyndsouza.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From Engineering Standards to Enterprise Capabilities</title>
+      <link>https://alwyndsouza.github.io/articles/engineering-standards-as-enterprise-capability</link>
+      <guid isPermaLink="true">https://alwyndsouza.github.io/articles/engineering-standards-as-enterprise-capability</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How data and AI leaders can turn standards into reusable infrastructure, rather than relying on manual enforcement.</description>
+      <category>engineering-leadership</category>
+      <category>data-strategy</category>
+      <category>dataops</category>
+      <category>context-engineering</category>
+    </item>
     <item>
       <title>From Data Marts to Context Marts: Engineering Trusted Knowledge for AI</title>
       <link>https://alwyndsouza.github.io/articles/from-data-marts-to-context-marts-engineering-trusted-knowledge-for-ai</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/from-data-marts-to-context-marts-engineering-trusted-knowledge-for-ai</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Traditional data marts organise trusted measures for analytics.</description>
       <category>data-engineering</category>
       <category>artificial-intelligence</category>
       <category>data-strategy</category>
@@ -24,14 +35,14 @@
       <link>https://alwyndsouza.github.io/articles/dbt-context-engineering-turning-your-data-platform-into-an-ai-ready-knowledge-system</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/dbt-context-engineering-turning-your-data-platform-into-an-ai-ready-knowledge-system</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>dbt models, documentation, metrics, contracts and lineage are a foundation for context engineering.</description>
     </item>
     <item>
       <title>Altimate Code and the Rise of the AI Engineering Harness</title>
       <link>https://alwyndsouza.github.io/articles/altimate-code-and-the-rise-of-the-ai-engineering-harness</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/altimate-code-and-the-rise-of-the-ai-engineering-harness</guid>
       <pubDate>Tue, 16 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore Altimate Code and the Rise of the AI Engineering Harness in this article from my writing archive.</description>
       <category>data-engineering</category>
       <category>data-science</category>
       <category>software-engineering</category>
@@ -43,7 +54,7 @@
       <link>https://alwyndsouza.github.io/articles/the-hidden-dependency-behind-reliable-ai-agents</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/the-hidden-dependency-behind-reliable-ai-agents</guid>
       <pubDate>Fri, 12 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore The Hidden Dependency Behind Reliable AI Agents in this article from my writing archive.</description>
       <category>data-science</category>
       <category>technology</category>
       <category>artificial-intelligence</category>
@@ -55,7 +66,7 @@
       <link>https://alwyndsouza.github.io/articles/dbt-wizard-cli-ai-agent-built-for-analytics-engineering</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/dbt-wizard-cli-ai-agent-built-for-analytics-engineering</guid>
       <pubDate>Sun, 07 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore dbt wizard cli: AI agent built for analytics engineering in this article from my writing archive.</description>
       <category>ai-agent</category>
       <category>dbt</category>
       <category>coding</category>
@@ -67,7 +78,7 @@
       <link>https://alwyndsouza.github.io/articles/dbt-wizard-cli-an-ai-agent-built-for-analytics-engineering</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/dbt-wizard-cli-an-ai-agent-built-for-analytics-engineering</guid>
       <pubDate>Sun, 07 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore dbt Wizard CLI: An AI Agent Built for Analytics Engineering in this article from my writing archive.</description>
       <category>ai-agent</category>
       <category>dbt</category>
       <category>coding</category>
@@ -79,7 +90,7 @@
       <link>https://alwyndsouza.github.io/articles/ai-cost-observability-two-open-source-tools-every-ai-developer-should-know</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/ai-cost-observability-two-open-source-tools-every-ai-developer-should-know</guid>
       <pubDate>Sat, 06 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore AI Cost Observability: Two Open Source Tools Every AI Developer Should Know in this article from my writing archive.</description>
       <category>open-source</category>
       <category>developer</category>
       <category>software-engineering</category>
@@ -91,7 +102,7 @@
       <link>https://alwyndsouza.github.io/articles/ai-skills-need-ci-cd-too</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/ai-skills-need-ci-cd-too</guid>
       <pubDate>Sat, 06 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore AI Skills Need CI/CD Too in this article from my writing archive.</description>
       <category>ai</category>
       <category>ai-agent</category>
       <category>data-engineering</category>
@@ -103,7 +114,7 @@
       <link>https://alwyndsouza.github.io/articles/stop-guessing-your-ai-spend-two-open-source-tools-that-track-every-token</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/stop-guessing-your-ai-spend-two-open-source-tools-that-track-every-token</guid>
       <pubDate>Sat, 06 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore Stop Guessing Your AI Spend: Two Open Source Tools That Track Every Token in this article from my writing archive.</description>
       <category>open-source</category>
       <category>developer</category>
       <category>software-engineering</category>
@@ -127,7 +138,7 @@
       <link>https://alwyndsouza.github.io/articles/your-ai-agent-was-reading-the-wrong-dbt-docs</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/your-ai-agent-was-reading-the-wrong-dbt-docs</guid>
       <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore Your AI Agent Was Reading the Wrong dbt docs in this article from my writing archive.</description>
       <category>dbt</category>
       <category>data-engineering</category>
       <category>data-analytics</category>
@@ -139,7 +150,7 @@
       <link>https://alwyndsouza.github.io/articles/dbt-v1-12-vars-yml-a-five-year-community-ask-finally-answered</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/dbt-v1-12-vars-yml-a-five-year-community-ask-finally-answered</guid>
       <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore dbt v1.12 vars.yml: A Five-Year Community Ask, Finally Answered in this article from my writing archive.</description>
       <category>dbt</category>
       <category>software-engineering</category>
       <category>analytics-engineering</category>
@@ -151,7 +162,7 @@
       <link>https://alwyndsouza.github.io/articles/dbt-core-v1-12-rewrites-the-semantic-layer-spec</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/dbt-core-v1-12-rewrites-the-semantic-layer-spec</guid>
       <pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore dbt Core v1.12 Rewrites the Semantic Layer Spec in this article from my writing archive.</description>
       <category>semantic-layer</category>
       <category>analytics-engineering</category>
       <category>data-engineering</category>
@@ -187,7 +198,7 @@
       <link>https://alwyndsouza.github.io/articles/testing-ai-skills-like-a-software-engineer</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/testing-ai-skills-like-a-software-engineer</guid>
       <pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore Testing AI Skills Like a Software Engineer in this article from my writing archive.</description>
       <category>agentic-ai</category>
       <category>artificial-intelligence</category>
       <category>ai-agent</category>
@@ -235,7 +246,7 @@
       <link>https://alwyndsouza.github.io/articles/the-complete-guide-to-agent-skills-for-agile-four-skills-for-better-scrum</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/the-complete-guide-to-agent-skills-for-agile-four-skills-for-better-scrum</guid>
       <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore The Complete Guide to Agent Skills for Agile: Four Skills for Better Scrum in this article from my writing archive.</description>
       <category>data-engineering</category>
       <category>agile</category>
       <category>ai-agent</category>
@@ -247,7 +258,7 @@
       <link>https://alwyndsouza.github.io/articles/ai-agents-explained-without-the-hype-a-data-engineer-s-take</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/ai-agents-explained-without-the-hype-a-data-engineer-s-take</guid>
       <pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore AI Agents Explained Without the Hype: A Data Engineer’s Take in this article from my writing archive.</description>
       <category>python</category>
       <category>machine-learning</category>
       <category>artificial-intelligence</category>
@@ -259,7 +270,7 @@
       <link>https://alwyndsouza.github.io/articles/mcp-vs-agentic-skills-which-architecture-should-you-choose</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/mcp-vs-agentic-skills-which-architecture-should-you-choose</guid>
       <pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore MCP vs. Agentic Skills: Which Architecture Should You Choose? in this article from my writing archive.</description>
       <category>data-engineering</category>
       <category>machine-learning</category>
       <category>model-context-protocol</category>
@@ -271,7 +282,7 @@
       <link>https://alwyndsouza.github.io/articles/a-better-way-to-do-real-time-streaming-redpanda-risingwave-explained</link>
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/a-better-way-to-do-real-time-streaming-redpanda-risingwave-explained</guid>
       <pubDate>Wed, 22 Apr 2026 00:00:00 GMT</pubDate>
-      <description></description>
+      <description>Explore A Better Way to Do Real-Time Streaming (Redpanda + RisingWave Explained) in this article from my writing archive.</description>
       <category>risingwave</category>
       <category>data-quality</category>
       <category>data-engineering</category>
@@ -347,18 +358,6 @@
       <category>dbt</category>
       <category>semantic-layer</category>
       <category>data-governance</category>
-    </item>
-    <item>
-      <title>dbt fusion — Under the Hood — The Technical Architecture</title>
-      <link>https://alwyndsouza.github.io/articles/dbt-fusion-under-the-hood-the-technical-architecture</link>
-      <guid isPermaLink="true">https://alwyndsouza.github.io/articles/dbt-fusion-under-the-hood-the-technical-architecture</guid>
-      <pubDate>Sat, 13 Dec 2025 00:00:00 GMT</pubDate>
-      <description>dbt fusion : Under the Hood—The Technical ArchitectureMore Than Just “Faster”The dbt Fusion Engine represents a fundamental architectural evolution from the leg...</description>
-      <category>dbt-labs</category>
-      <category>data-transformation</category>
-      <category>dbt</category>
-      <category>data-engineering</category>
-      <category>developer-experience</category>
     </item>
   </channel>
 </rss>

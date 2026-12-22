@@ -1,0 +1,31 @@
+# Alwyn D'Souza — Data & AI Engineering Leader
+
+> Hands-on data and AI engineering leadership: developing people, shaping strategy and building trusted enterprise capabilities for business value at scale.
+
+This is the public professional portfolio of Alwyn D'Souza, based in Sydney, Australia. It covers enterprise data platforms, engineering leadership, DataOps, governance, semantic layers, context engineering and practical AI adoption. Distinguish published case studies from open-source reference implementations and proposed designs.
+
+## Professional profile
+
+- [Home](https://alwyndsouza.github.io/): Positioning, selected work and engineering capabilities.
+- [Leadership](https://alwyndsouza.github.io/about/): Leadership approach, focus areas and professional profile.
+- [LinkedIn](https://www.linkedin.com/in/alwynanildsouza/): Professional identity and connections.
+
+## Selected work
+
+- [AI-augmented code review case study](https://alwyndsouza.github.io/articles/from-4-days-to-2-hours-how-context-aware-ai-transformed-our-code-reviews/): Published example of contextual AI-assisted engineering.
+- [dbt CI/CD with Slim CI](https://alwyndsouza.github.io/projects/dbt-cicd-pipeline-slim-ci/): Open-source reference implementation for engineering quality and reliable delivery.
+- [Modern Data Stack on Databricks](https://alwyndsouza.github.io/projects/mds-databricks-semantic-layer/): Reference implementation for governed metrics and reusable analytics.
+- [AI-ready retail intelligence](https://alwyndsouza.github.io/projects/ai-ready-retail-intelligence/): Proposed blueprint and synthetic SQL demo; not a deployed enterprise solution.
+- [All projects](https://alwyndsouza.github.io/projects/): Public reference projects and prototypes.
+
+## Insights
+
+- [Engineering standards as enterprise capabilities](https://alwyndsouza.github.io/articles/engineering-standards-as-enterprise-capability/): Leadership, operating models and engineering quality.
+- [Writing archive](https://alwyndsouza.github.io/articles/): Published technical articles and summaries.
+- [Medium](https://medium.com/@aradsouza): Original published articles.
+- [GitHub](https://github.com/alwyndsouza): Public open-source contributions.
+
+## Optional
+
+- [Sitemap](https://alwyndsouza.github.io/sitemap.xml): Index of public portfolio pages.
+- [RSS feed](https://alwyndsouza.github.io/rss.xml): Latest published writing.
