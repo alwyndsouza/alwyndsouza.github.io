@@ -5,8 +5,20 @@
     <link>https://alwyndsouza.github.io</link>
     <description>Practical writing on Data Engineering, DataOps, dbt, Databricks, and AI Agents. Articles, open-source projects, and lessons from production data platforms.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:57:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:46:55 GMT</lastBuildDate>
     <atom:link href="https://alwyndsouza.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Does Your Enterprise AI Strategy Really Need an Ontology?</title>
+      <link>https://alwyndsouza.github.io/articles/does-your-enterprise-ai-strategy-really-need-an-ontology</link>
+      <guid isPermaLink="true">https://alwyndsouza.github.io/articles/does-your-enterprise-ai-strategy-really-need-an-ontology</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>When formal business semantics create value, when existing capabilities are sufficient, and how to build trusted enterprise knowledge for… Continue reading on M</description>
+      <category>artificial-intelligence</category>
+      <category>data-engineering</category>
+      <category>knowledge-graph</category>
+      <category>data-strategy</category>
+      <category>context-engineering</category>
+    </item>
     <item>
       <title>Beyond the Semantic Layer: Architecting Enterprise Knowledge for AI</title>
       <link>https://alwyndsouza.github.io/articles/beyond-the-semantic-layer-architecting-enterprise-knowledge-for-ai</link>
@@ -346,16 +358,6 @@
       <category>data</category>
       <category>ai-agent</category>
       <category>mcp-server</category>
-      <category>data-governance</category>
-      <category>dbt</category>
-    </item>
-    <item>
-      <title>Metrics as Code: Building a Semantic Layer With dbt and MetricFlow</title>
-      <link>https://alwyndsouza.github.io/articles/metrics-as-code-building-a-semantic-layer-with-dbt-and-metricflow</link>
-      <guid isPermaLink="true">https://alwyndsouza.github.io/articles/metrics-as-code-building-a-semantic-layer-with-dbt-and-metricflow</guid>
-      <pubDate>Sat, 14 Mar 2026 00:00:00 GMT</pubDate>
-      <description>How to define business metrics once, version them in Git, and serve them consistently to every dashboard, notebook, and AI agent in your stackThe Idea in One Se...</description>
-      <category>data</category>
       <category>data-governance</category>
       <category>dbt</category>
     </item>
