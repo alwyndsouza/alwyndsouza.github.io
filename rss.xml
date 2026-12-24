@@ -5,7 +5,7 @@
     <link>https://alwyndsouza.github.io</link>
     <description>Practical writing on Data Engineering, DataOps, dbt, Databricks, and AI Agents. Articles, open-source projects, and lessons from production data platforms.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:46:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:50:12 GMT</lastBuildDate>
     <atom:link href="https://alwyndsouza.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Does Your Enterprise AI Strategy Really Need an Ontology?</title>
@@ -60,6 +60,18 @@
       <guid isPermaLink="true">https://alwyndsouza.github.io/articles/dbt-context-engineering-turning-your-data-platform-into-an-ai-ready-knowledge-system</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description>dbt models, documentation, metrics, contracts and lineage are a foundation for context engineering.</description>
+    </item>
+    <item>
+      <title>Your Next Data Mart Won’t Be for Humans</title>
+      <link>https://alwyndsouza.github.io/articles/your-next-data-mart-won-t-be-for-humans</link>
+      <guid isPermaLink="true">https://alwyndsouza.github.io/articles/your-next-data-mart-won-t-be-for-humans</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>dbt’s new context engineering package lets data teams build governed knowledge for AI agents using the models, tests and CICD they already have AI agents don’t </description>
+      <category>ai-agent</category>
+      <category>context-engineering</category>
+      <category>dbt</category>
+      <category>artificial-intelligence</category>
+      <category>data-engineering</category>
     </item>
     <item>
       <title>Altimate Code and the Rise of the AI Engineering Harness</title>
@@ -348,18 +360,6 @@
       <category>databricks</category>
       <category>data-engineering</category>
       <category>databricks-asset-bundles</category>
-    </item>
-    <item>
-      <title>The dbt MCP Server: How the Model Context Protocol Bridges Governed Data to AI Agents</title>
-      <link>https://alwyndsouza.github.io/articles/the-dbt-mcp-server-how-the-model-context-protocol-bridges-governed-data-to-ai-agents</link>
-      <guid isPermaLink="true">https://alwyndsouza.github.io/articles/the-dbt-mcp-server-how-the-model-context-protocol-bridges-governed-data-to-ai-agents</guid>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 GMT</pubDate>
-      <description>LLMs are smart but blind. Your semantic layer is organised but silent. MCP is the bridge that lets AI see your data — and answer questions without hallucinating...</description>
-      <category>data</category>
-      <category>ai-agent</category>
-      <category>mcp-server</category>
-      <category>data-governance</category>
-      <category>dbt</category>
     </item>
   </channel>
 </rss>
